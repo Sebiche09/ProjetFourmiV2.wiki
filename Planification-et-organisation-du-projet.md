@@ -1,3 +1,4 @@
+# Planning
 ## Semaine 1 : Conception Initiale et Définition des Fonctionnalités (Du 23 octobre au 27 octobre)
 
 - **Objectifs :**
@@ -48,3 +49,28 @@
 
 - **Livrable attendu :**
   - Version finale du programme avec les ajustements.
+
+***
+# Analyse Réflexive du Fonctionnement du Groupe
+
+## Forces
+
+- [ ] Force 1 : (Grande motivation dans le développement du projet)
+- [ ] Force 2 : (Le groupe à beaucoup d'idées et fait son possible pour les mettre en place)
+
+## Faiblesses
+
+- [ ] Faiblesse 1 : (Une organisation globale du groupe qui peut être amélioré)
+- [ ] Faiblesse 2 : (Le groupe, les premières semaines, n'a pas suivi ses objectifs et s'est dispersé au détriment du client.)
+
+## Actions Concrètes pour l'Amélioration
+
+- [ ] Action 1 : (Création d'un planning propre et structuré)
+- [ ] Action 2 : (Partage des tâches dans le groupe)
+- [ ] Action 3 : (Meilleur écoute des conseils du client)
+
+## Mises à Jour Régulières
+
+- [ ] Mise à jour du (01/12/2023) : (Création de cette page wiki, cette section comprendra les futurs misent à jour du projet )
+
+***
