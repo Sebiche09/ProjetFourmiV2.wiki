@@ -1,6 +1,3 @@
-
-# Planification du Projet
-
 ## Semaine 1 : Conception Initiale et Définition des Fonctionnalités (Du 23 octobre au 27 octobre)
 
 - **Objectifs :**
