@@ -83,6 +83,9 @@ La fourmi avance et creuse toute seule mais elle n'est pas envore soumise à la 
 Le client pourra intéragir avec le nombre de fourmi et la quantité de nourriture à disposition.
 
 # Analyse du projet - Diagrammes d'architecture et de classes
+[Diagramme UML](https://github.com/Sebiche09/ProjetFourmiV2/files/13507438/Blank.diagram.pdf)
 # Projet : Spécifications de méthodes et de classes
 # Planification et organisation du projet
+
+
 # Projet : Incrément fonctionnel
