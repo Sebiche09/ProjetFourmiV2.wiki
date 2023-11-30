@@ -1,5 +1,4 @@
-# Cahier des charges du projet
-# Spécifications du Projet - Simulation de Colonie de Fourmis en 3D
+# Cahier des charges du projet - Simulation de Colonie de Fourmis en 3D
 
 ## 1. Introduction
 ### 1.1 Contexte
