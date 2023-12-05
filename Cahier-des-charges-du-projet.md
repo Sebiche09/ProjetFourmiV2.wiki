@@ -61,7 +61,9 @@ Les utilisateurs devraient pouvoir accélérer le passage du temps pour observer
 Le projet sera développé en utilisant le langage de programmation Python.
 
 ## 4. Planification Agile
-Le projet suivra une méthodologie de développement agile, permettant des itérations itératives et des ajustements continus en fonction des besoins du client.
+Le projet suivra une méthodologie de développement agile, permettant des itérations et des ajustements continus en fonction des besoins du client.
+Nous aurons une compte rendu avec le client 1 fois par semaine. Nous visons des itérations courte afin d'avoir une grande adaptabilité.
+Des réunions d'une heure toute les semaines seront organisé avec le client pour garantir une communication régulière.
 
 ## 5. Contraintes Techniques
 L'application doit être compatible avec les systèmes d'exploitation courants (Windows, macOS, Linux). Les bibliothèques et modules Python utilisés doivent être bien documentés.
