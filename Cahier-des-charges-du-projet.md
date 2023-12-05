@@ -7,7 +7,7 @@ M. Fourmillion, passionné par les fourmis et travaillant dans un musée, souhai
 
 ### 1.2 Objectif
 
-L'objectif de ce projet est de concevoir et développer une application en Python capable de simuler une colonie de fourmis en 3D. La simulation devrait offrir un environnement réaliste et interactif. Les fourmis devront présenter un comportement autonome grâce à des algorithmes d'intelligence artificielle (IA) et respecter les rôles traditionnels au sein de la colonie (ouvrières, reine, etc.).
+L'objectif de ce projet est de concevoir et développer une application en Python capable de simuler une colonie de fourmis en 3D. La simulation devrait offrir un environnement réaliste et interactif. Les fourmis devront présenter un comportement autonome grâce à des algorithmes aléatoire et respecter les rôles traditionnels au sein de la colonie (ouvrières, reine, etc.).
 
 Le programme vise à aider l'utilisateur à comprendre le comportement des fourmis afin qu'il puisse agir en conséquence. Comprendre le comportement des fourmis permettra à l'utilisateur d'ajuster les paramètres de leur environnement et de savoir ce qu'il ne faut pas faire pour assurer la survie des fourmis étudiées.
 
@@ -35,7 +35,7 @@ Les utilisateurs devraient pouvoir ajouter de nouvelles fourmis à la colonie. I
 Les utilisateurs devraient pouvoir créer des galeries et distribuer de la nourriture dans l'environnement.
 
 #### Intelligence Artificielle des Fourmis :
-Les fourmis devraient être équipées d'algorithmes d'IA pour leur permettre de se déplacer, de chercher de la nourriture, d'interagir avec l'environnement et de remplir leurs rôles spécifiques. Nous avons choisi d'implémenter une IA de base dans notre simulation pour améliorer l'équité. En fournissant aux fourmis une IA simple, elles acquièrent la capacité de prendre des décisions individuelles, favorisant un comportement plus nuancé et varié par rapport à un algorithme uniforme appliqué à chaque fourmi. L'objectif de cette approche est d'isoler le comportement de chaque fourmi dans le programme, permettant une simulation plus réaliste et dynamique où chaque fourmi peut réagir de manière autonome à son environnement.
+Les fourmis devraient être équipées d'algorithmes aléatoire pour leur permettre de se déplacer, de chercher de la nourriture, d'interagir avec l'environnement et de remplir leurs rôles spécifiques. Nous avons choisi d'implémenter un algorithme de base dans notre simulation pour plus de simplicité. En fournissant aux fourmis un algorithme aléatoire simple, elles acquièrent la capacité de se déplacer, prendre de la nourriture, suivre une trace de phéromone,... L'objectif de cette approche est d'isoler le comportement de chaque fourmi dans le programme, permettant une simulation plus réaliste et dynamique où chaque fourmi peut réagir de manière autonome à son environnement.
 
 #### Rôles des Fourmis :
 Les fourmis devraient respecter leurs rôles au sein de la colonie (ouvrières, reine, etc.) avec des comportements spécifiques à chaque rôle. Par exemple, les ouvrières sont dédiées à des tâches telles que la construction, la collecte de nourriture et d'autres activités essentielles. La reine, quant à elle, assure la reproduction et la survie à long terme de la colonie. La spécialisation des rôles améliore l'efficacité et garantit la survie prospère de la communauté dans son ensemble.
