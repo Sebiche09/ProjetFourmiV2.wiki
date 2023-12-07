@@ -24,10 +24,10 @@ L'amateur est un utilisateur non-professionnel ou novice qui souhaite interagir 
 #### 2.1.3 Professionnel
 Pour les utilisateurs ayant des connaissances approfondies en entomologie, l'application offre une interface avancée permettant de visualiser des statistiques détaillées sur le comportement individuel des fourmis et les différentes intéractions
 
-### 2.3 Personnalisation de l'Expérience Utilisateur
+### 2.2 Personnalisation de l'Expérience Utilisateur
 Chaque type d'utilisateur aura une expérience utilisateur adaptée à ses besoins. Par exemple, l'interface de l'amateur sera simplifiée, tandis que celle de l'administrateur offrira des options plus avancées.
 
-### 2.4 Retours Utilisateurs
+### 2.3 Retours Utilisateurs
 Des mécanismes de collecte de retours utilisateurs seront mis en place pour chaque type d'utilisateur afin d'améliorer constamment l'expérience de la simulation en fonction des besoins et des suggestions des utilisateurs.
 
 ## 3. Spécifications Fonctionnelles
