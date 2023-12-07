@@ -11,8 +11,27 @@ L'objectif de ce projet est de concevoir et développer une application en Pytho
 
 Le programme vise à aider l'utilisateur à comprendre le comportement des fourmis afin qu'il puisse agir en conséquence. Comprendre le comportement des fourmis permettra à l'utilisateur d'ajuster les paramètres de leur environnement et de savoir ce qu'il ne faut pas faire pour assurer la survie des fourmis étudiées.
 
-## 2. Spécifications Fonctionnelles
-### 2.1 Produit Minimum Viable (PMV)
+## 2. Rôles Utilisateurs
+
+### 2.1 Description des Rôles
+
+#### 2.1.1 Administrateur
+L'administrateur développera en collaboration avec le(s) client(s) le programme, il s'occupera de la gestion du projet et aura un accès complet à toutes les fonctionnalités de l'application.
+
+#### 2.1.2 Amateur
+L'amateur est un utilisateur non-professionnel ou novice qui souhaite interagir avec la simulation sans pousser celle-ci à son plein potentiel. Il peut donc ajuster les paramètres de base (vitesse de jeu, taux de spawn) et "s'amuser" avec celle-ci
+
+#### 2.1.3 Professionnel
+Pour les utilisateurs ayant des connaissances approfondies en entomologie, l'application offre une interface avancée permettant de visualiser des statistiques détaillées sur le comportement individuel des fourmis et les différentes intéractions
+
+### 2.3 Personnalisation de l'Expérience Utilisateur
+Chaque type d'utilisateur aura une expérience utilisateur adaptée à ses besoins. Par exemple, l'interface de l'amateur sera simplifiée, tandis que celle de l'administrateur offrira des options plus avancées.
+
+### 2.4 Retours Utilisateurs
+Des mécanismes de collecte de retours utilisateurs seront mis en place pour chaque type d'utilisateur afin d'améliorer constamment l'expérience de la simulation en fonction des besoins et des suggestions des utilisateurs.
+
+## 3. Spécifications Fonctionnelles
+### 3.1 Produit Minimum Viable (PMV)
 
 Le PMV pour notre projet comprend :
 
@@ -23,7 +42,7 @@ Le PMV pour notre projet comprend :
 - Absence d'une interface utilisateur graphique (GUI). Le code devrait être lancé avec des paramètres.
 - Permettre au client d'interagir avec le nombre de fourmis et la quantité de nourriture disponible.
 
-### 2.2 Simulation de Colonie
+### 3.2 Simulation de Colonie
 
 #### Environnement 3D :
 L'application devrait présenter une simulation 3D de la colonie de fourmis avec une interface utilisateur graphique.
@@ -44,7 +63,7 @@ Les fourmis devraient respecter leurs rôles au sein de la colonie (ouvrières, 
 #### Phéromones :
 Les fourmis devraient émettre des phéromones pour communiquer entre elles et marquer des chemins. Ce système de communication chimique joue un rôle essentiel dans la cohésion et l'organisation de la colonie. En se déplaçant dans leur environnement, les fourmis libèrent des phéromones, laissant une traînée qui peut être suivie par d'autres membres. Cela permet aux autres fourmis de retrouver leur chemin vers la nourriture ou simplement de retourner au nid.
 
-### 2.3 Gestion du Temps
+### 3.3 Gestion du Temps
 
 #### Horloge :
 L'application devrait implémenter une horloge pour suivre le passage des jours dans la simulation.
@@ -58,10 +77,10 @@ Chaque jour, il devrait y avoir une probabilité pour que les fourmis trouvent d
 #### Accélération du Temps :
 Les utilisateurs devraient pouvoir accélérer le passage du temps pour observer l'évolution de la colonie à différentes vitesses.
 
-## 3. Langage de Programmation
+## 4. Langage de Programmation
 Le projet sera développé en utilisant le langage de programmation Python.
 
-## 4. Planification Agile
+## 5. Planification Agile
 Le projet suivra une méthodologie de développement agile, permettant des itérations et des ajustements continus en fonction des besoins du client.
 Nous aurons une compte rendu avec le client 1 fois par semaine. Nous visons des itérations courte afin d'avoir une grande adaptabilité.
 Des réunions d'une heure toute les semaines seront organisé avec le client pour garantir une communication régulière.
@@ -72,13 +91,13 @@ Semaine 3-4-5 - Tests et correction suite à l'avis du client, développement d'
 Semaine 6 - Finalisation du projet après entrevue avec le client et correction des derniers points.
 Semaine 7-8 : Collaboration avec le client pour sortir le produit final - version final du programme tenant en rigueur les avis constructifs du client.
 
-## 5. Contraintes Techniques
+## 6. Contraintes Techniques
 L'application doit être compatible avec les systèmes d'exploitation courants (Windows, macOS, Linux). Les bibliothèques et modules Python utilisés doivent être bien documentés.
 
-## 6. Suivi et Validation
+## 7. Suivi et Validation
 Nous prévoyons de collaborer étroitement avec le client, en recherchant des avis d'experts pour affiner et améliorer le programme de simulation. Notre objectif est d'aider le client à développer un programme qui s'aligne parfaitement sur ses attentes, garantissant une solution personnalisée et efficace.
 
-## 7. Conclusion
+## 8. Conclusion
 Cette spécification de projet définit les exigences pour une simulation de colonie de fourmis en 3D. Le PMV inclut une simulation de base avec une seule fourmi, une horloge, une gestion du temps et des interactions minimales. Le projet sera réalisé par le groupe "2TL2-6" sur une période de 7 semaines, en suivant une méthodologie agile pour plus de flexibilité
 
 ***
