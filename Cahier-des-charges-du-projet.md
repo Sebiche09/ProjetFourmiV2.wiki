@@ -66,6 +66,7 @@ Le projet suivra une méthodologie de développement agile, permettant des itér
 Nous aurons une compte rendu avec le client 1 fois par semaine. Nous visons des itérations courte afin d'avoir une grande adaptabilité.
 Des réunions d'une heure toute les semaines seront organisé avec le client pour garantir une communication régulière.
 
+En première semaine, 
 ## 5. Contraintes Techniques
 L'application doit être compatible avec les systèmes d'exploitation courants (Windows, macOS, Linux). Les bibliothèques et modules Python utilisés doivent être bien documentés.
 
