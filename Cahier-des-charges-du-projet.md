@@ -86,9 +86,13 @@ Nous aurons une compte rendu avec le client 1 fois par semaine. Nous visons des 
 Des réunions d'une heure toute les semaines seront organisé avec le client pour garantir une communication régulière.
 
 Semaine 1 - Rencontre avec le client pour clarifier les besoins et conception initlae de l'architecture.
+
 Semaine 2 - Développement des fonctionnalités du PMV et intégration des fonctionnalités de base - première version fonctionnel du programme.
+
 Semaine 3-4-5 - Tests et correction suite à l'avis du client, développement d'un code plus propre - deuxième version fonctionnel du progamme.
+
 Semaine 6 - Finalisation du projet après entrevue avec le client et correction des derniers points.
+
 Semaine 7-8 : Collaboration avec le client pour sortir le produit final - version final du programme tenant en rigueur les avis constructifs du client.
 
 ## 6. Contraintes Techniques
