@@ -1,34 +1,28 @@
 # Analyse du projet - Diagrammes d'architecture et de classes
-## **diagramme de classe UML**
+## Diagramme de Classe UML
 ![Blank diagram (1)](https://github.com/Sebiche09/ProjetFourmiV2/assets/149938750/86e15a93-621a-424b-bf9f-66e435b47e0b)
-### Légende : 
-- Héritage 
+**Légende :**
+- **Héritage :** On observe un grand nombre de relations d'héritage dans ce schéma. En effet, une classe `Ant` a été créée comme classe de référence pour les différents types de fourmis (`Soldier`, `Explorer`, `Slaver`, `Slave`, `Nurse`, `Male`, `Queen`). L'utilisation de l'héritage facilite et allège le code, permettant ainsi d'utiliser les paramètres de la classe `Ant` pour toutes les classes enfants. Dans notre modèle, chaque fourmi a un seul type de fourmi, mais il peut y avoir un nombre infini de fourmis dans la classe `Ant`.
 
-   On observe un grand nombre de relation héritage dans ce schéma. En effet, nous avons crée une classe Ant, celle ci est la classe référante aux différents type de fourmis (Soldier, Explorer, Slaver, Slave, Nurse, male, Queen). Nous utilisons une classe héritage afin de faciliter et rendre plus léger le code, cela permet donc d'utiliser les paramètres de la classe Ant à toutes les classes enfants.
-Dans notre modèle, chaque fourmi n'a qu'un seul type de fourmi mais il peut y avoir un nombre infini de fourmi dans la classe Ant
+- **Relation Reine - Nid :** Dans cette relation, le nid ne peut exister sans une reine. Par conséquent, si aucun objet reine n'est créé, la colonie et donc la simulation ne seront pas créées. La relation est représentée avec un losange noir.
 
-- Relation reine - nid
+- **Relation Reine - Larves :** La reine pond autant de larves qu'elle veut, mais une larve n'appartient qu'à une seule reine. Sans la reine, aucune larve ne peut exister. La relation est représentée avec un losange noir.
 
-    Dans cette relation, le nid ne peut exister sans une reine et par conséquent, si aucun objet reine n'est crée, la colonie et donc la simulation ne sera pas créee. La relation est donc représenté avec un losange noir.
+- **Relation Larves - Nid :** La présence de larves est indispensable au bon fonctionnement de la classe `AntColony`. La relation est représentée avec un losange noir.
 
-- Relation reine - larves
+- **Relation Fourmis - Nid :** La relation est représentée par un losange blanc. Une colonie peut exister avec une reine et des larves, même si elle ne contient pas nécessairement des fourmis.
 
-    Dans cette relation, la reine pond autant de larves qu'elle veut mais une larve n'appartient qu'a une seule reine. Sans la reine, il est évidemment logique qu'aucune larve ne peut exister, c'est pour cela que la relation est représenté avec un losange noir.
+**Texte Explicatif :**
+Expliquons brièvement les choix faits dans la création des classes. Nous avons donc dans la classe mère (`Ant`) différents attributs indispensables au bon fonctionnement d'une fourmi, tels que son id, sa taille, son type, sa position, etc. Lorsqu'un type de fourmi possède des caractéristiques spécifiques, ces attributs sont spécifiés dans la classe du type de fourmi.
 
-- Relation larves - nid
+Nous avons ajouté certaines fonctions telles que `eat()`, `dead()` qui, lorsqu'elles sont appelées, permettent de définir des attributs de la classe. La reine possède un attribut `laying_rate` qui gère le spawn des larves. Plus ce `laying_rate` est faible, plus les chances qu'une larve apparaisse sont faibles.
 
-    Dans cette relation nous observons un losange noir ce qui signifie que sans larves, nous ne pourront jamais avoir de colonie. En effet, un reine seule dans sa colonie ne représente pas une colonie. Par conséquent, les larves sont obligatoire au bon fonctionnement de la classe AntColony
+Nous avons créé des dictionnaires pour les fourmis et pour les larves, où nous stockons les informations de chaque fourmi et larve.
 
-- Relation fourmis - nid
+## Schéma d'Architecture
+![Blank diagram (2)](https://github.com/Sebiche09/ProjetFourmiV2/assets/149938750/ced26217-a4b9-4fcc-9d6c-6529f15607f8)
+**Texte Explicatif :**
+Voici un schéma assez simpliste de notre programme. Commençons par le `main`. Lors du lancement du programme, nous avons la possibilité de spécifier des arguments. Ceux-ci sont primordiaux car ils détermineront le type d'application. Si le paramètre `--gui` est introduit, alors le programme lancera l'interface graphique et l'utilisateur interagira directement avec la simulation. Si aucun paramètre ou certains paramètres spécifiques sont introduits, le programme lancera le programme en invite de commande, laissant l'utilisateur introduire des données et modifier des données directement dans l'invite.
 
-    Cette relation est représenté par un losange blanc. en effet, la fourmi n'est pas nécessaire à la colonie, si une colonie possède une reine et des larves, alors celle ci est déjà considéré comme une colonie.
+Une fois la simulation créée, l'utilisateur modifiera donc certaines valeurs dans l'invite ou dans l'interface graphique qui seront traitées par le programme et ces changements seront affichés instantanément.
 
-### Texte explicatif
-
-Expliquons brievement les choix fait dans la création des classes, nous avons donc dans la classe mère différents attributs indispensable au bon fonctionnement d'une fourmi comme son id, sa taille, son type, sa position, ...
-Lorsqu'un type de fourmi possède des caractéristiques spécifiques à elle, alors les attributs seront spécifiés dans la classe du type de fourmi. 
-Nous avons ajouté certaines fonctions tel quel eat(), dead() qui lorsqu'elles sont appelées, permettent de définir des attributs de la classe.
-
-La reine possède un attribut laying_rate qui gère le spawn des larves. Plus ce laying_rate sera faible, plus les chances qu'une larve apparaisse soit faible.
-
-Nous avons crée des dictionnaires pour les fourmis et pour les larves, nous stockons à l'intérieur les informations de chaque fourmis et larves.
