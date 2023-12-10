@@ -1,12 +1,12 @@
 # Analyse du projet - Diagrammes d'architecture et de classes
 ## Diagramme de Classe UML
-![Blank diagram (1)](https://github.com/Sebiche09/ProjetFourmiV2/assets/149938750/86e15a93-621a-424b-bf9f-66e435b47e0b)
+![Blank diagram (1)](https://github.com/Sebiche09/ProjetFourmiV2/assets/149938750/04aff557-ed2e-45b8-8433-45a5bd0fb6ef)
 **Légende :**
 - **Héritage :** On observe un grand nombre de relations d'héritage dans ce schéma. En effet, une classe `Ant` a été créée comme classe de référence pour les différents types de fourmis (`Soldier`, `Explorer`, `Slaver`, `Slave`, `Nurse`, `Male`, `Queen`). L'utilisation de l'héritage facilite et allège le code, permettant ainsi d'utiliser les paramètres de la classe `Ant` pour toutes les classes enfants. Dans notre modèle, chaque fourmi a un seul type de fourmi, mais il peut y avoir un nombre infini de fourmis dans la classe `Ant`.
 
-- **Relation Reine - Nid :** Dans cette relation, le nid ne peut exister sans une reine. Par conséquent, si aucun objet reine n'est créé, la colonie et donc la simulation ne seront pas créées. La relation est représentée avec un losange noir.
+- **Relation Reine - Nid :** La présence d'une reine est indispensable au bon fonctionnement de la classe `AntColony`. La relation est représentée avec un losange noir.
 
-- **Relation Reine - Larves :** La reine pond autant de larves qu'elle veut, mais une larve n'appartient qu'à une seule reine. Sans la reine, aucune larve ne peut exister. La relation est représentée avec un losange noir.
+- **Relation Reine - Larves :** La reine pond autant de larves qu'elle veut, mais une larve n'appartient qu'à une seule reine. Une fois les larves pondues, la reine n'a plus aucun contrôle sur le larve. Par conséquent la relation est représentée avec une simple flèche.
 
 - **Relation Larves - Nid :** La présence de larves est indispensable au bon fonctionnement de la classe `AntColony`. La relation est représentée avec un losange noir.
 
