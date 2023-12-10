@@ -20,7 +20,7 @@ Nous avons ajouté certaines fonctions telles que `eat()`, `dead()` qui, lorsqu'
 Nous avons créé des dictionnaires pour les fourmis et pour les larves, où nous stockons les informations de chaque fourmi et larve.
 
 ## Schéma d'Architecture
-![Blank diagram (2)](https://github.com/Sebiche09/ProjetFourmiV2/assets/149938750/ced26217-a4b9-4fcc-9d6c-6529f15607f8)
+![288604226-ced26217-a4b9-4fcc-9d6c-6529f15607f8](https://github.com/Sebiche09/ProjetFourmiV2/assets/149938750/949a25c4-03a9-4c0d-9d3b-528927bd7a67)
 **Texte Explicatif :**
 Voici un schéma assez simpliste de notre programme. Commençons par le `main`. Lors du lancement du programme, nous avons la possibilité de spécifier des arguments. Ceux-ci sont primordiaux car ils détermineront le type d'application. Si le paramètre `--gui` est introduit, alors le programme lancera l'interface graphique et l'utilisateur interagira directement avec la simulation. Si aucun paramètre ou certains paramètres spécifiques sont introduits, le programme lancera le programme en invite de commande, laissant l'utilisateur introduire des données et modifier des données directement dans l'invite.
 
