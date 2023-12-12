@@ -1,4 +1,3 @@
-Bien sûr, voici la version en Markdown pour une meilleure lisibilité :
 
 **Spécifications de Maxime Delcorte**
 
