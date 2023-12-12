@@ -7,7 +7,7 @@
 ---
 **Spécifications de Sébastien Vleminckx**
 
-1. Spécification 1 : src/main.py
+1. Spécification 1 : [src/main.py](https://github.com/Sebiche09/ProjetFourmiV2/blob/main/src/main.py)
 
      Exécute une simulation en mode ligne de commande d'une colonie
      de fourmis pendant une période donnée.
