@@ -7,7 +7,9 @@
 ---
 **Spécifications de Sébastien Vleminckx**
 
-1. Spécification 1 : Exécute une simulation en mode ligne de commande d'une colonie
+1. Spécification 1 : src/main.py
+
+     Exécute une simulation en mode ligne de commande d'une colonie
      de fourmis pendant une période donnée.
 
       PRE:
