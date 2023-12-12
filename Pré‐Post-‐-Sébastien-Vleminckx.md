@@ -1,14 +1,8 @@
-# Pré-Post
-
-## Maxime Delcorte
-
-## Florian Scalais
-
 ---
 **Spécifications de Sébastien Vleminckx**
 
-1. Spécification 1 : [src/main.py](https://github.com/Sebiche09/ProjetFourmiV2/blob/main/src/main.py)
-
+1. Spécification 1 : run_simulation_cli(ant_colony, simulation_time) --> [src/main.py](https://github.com/Sebiche09/ProjetFourmiV2/blob/main/src/main.py)
+     
      Exécute une simulation en mode ligne de commande d'une colonie
      de fourmis pendant une période donnée.
 
@@ -37,3 +31,6 @@
 5. Spécification 5 : [Description de la spécification 5]
    - [Détails supplémentaires, le cas échéant]
    - Signature de validation : *Sébastien Vleminckx*
+
+
+
