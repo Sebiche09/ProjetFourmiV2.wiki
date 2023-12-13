@@ -44,22 +44,4 @@
 
    *Signature de validation :* Sébastien Vleminckx
 
-## 4. `check_color_and_adjust(x, y, move, count, window_width, window_height, screen)`
-   - [src/simulation/intelligence/simple_ai.py](https://github.com/Sebiche09/ProjetFourmiV2/blob/main/src/simulation/intelligence/simple_ai.py)
 
-    Fonction pour vérifier la couleur sous la fourmi et ajuster le mouvement en conséquence.
-
-    **PRE:**
-    - `x` et `y` sont les coordonnées actuelles de la fourmi.
-    - `move` est un flottant représentant la direction actuelle de la fourmi.
-    - `count` est un entier représentant un compteur.
-    - `window_width` et `window_height` sont des entiers représentant la largeur et la hauteur de la fenêtre.
-    - `screen` est la surface de la fenêtre de simulation.
-
-    **POST:**
-    - Vérifie la couleur sous la fourmi sur la surface de la fenêtre.
-    - Si la couleur correspond à une zone de creusage (vert), ajuste le mouvement en conséquence.
-    - Si la couleur est différente, la fourmi continue dans la direction actuelle.
-    - Les nouveaux `move` et `count` sont renvoyés après ajustement.
-
-   *Signature de validation :* Sébastien Vleminckx
