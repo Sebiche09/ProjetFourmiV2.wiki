@@ -48,7 +48,10 @@
   - Effectuer des ajustements en fonction des retours du client.
 
 - **Livrable attendu :**
-  - Version finale du programme avec les ajustements.
+  - Présentation des tests unitaire
+  - Présentation de try except
+  - Présentation planning détaillé
+  - Présentation des pré-post
 
 ***
 # Analyse Réflexive du Fonctionnement du Groupe
@@ -72,5 +75,5 @@
 ## Mises à Jour Régulières
 
 - [ ] Mise à jour du (01/12/2023) : (Création de cette page wiki, cette section comprendra les futurs misent à jour du projet )
-
+- [ ] Mise à jour du (13/12/2023) : Organisation du groupe afin de présenter le vendredi 14/12 certains points (try...except, tests unitaires, pré-post et planning détaillé)
 ***
